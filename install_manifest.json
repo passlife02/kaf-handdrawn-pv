@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "installed_on": "2026-12-28",
+  "skill_root": "C:\\Users\\36213\\.dsh\\skills",
+  "counts": {
+    "laohu_after_effects": 30,
+    "scenario_reference_skills": 2,
+    "hiapi_hand_painted": 1
+  },
+  "notes": [
+    "LAOHU skills are CC BY-NC-SA 4.0: non-commercial, attribution, share-alike; upstream NOTICE and license ship beside every installed copy.",
+    "Scenario skills are MIT reference material; Scenario MCP is not configured and is not assumed available.",
+    "HiAPI is MIT. Its optional paid music/lyrics services were not called. Its SKILL.md description was quoted for YAML compatibility and license: MIT was added; NOTICE records the edit.",
+    "This manifest counts third-party installs only. The original kaf-handdrawn-pv v2 controller, references, pvkit and director boards are edited in this repository and synced to the global skill directory separately."
+  ],
+  "installed": [
+    {
+      "name": "ae-anime-fire",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-anime-fire/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-anime-fire"
+    },
+    {
+      "name": "ae-book-open-effect",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-book-open-effect/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-book-open-effect"
+    },
+    {
+      "name": "ae-bw-impact-flash",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-bw-impact-flash/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-bw-impact-flash"
+    },
+    {
+      "name": "ae-card-atlas-flip",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-card-atlas-flip/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-card-atlas-flip"
+    },
+    {
+      "name": "ae-cartoon-card-character",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-cartoon-card-character/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-cartoon-card-character"
+    },
+    {
+      "name": "ae-cartoon-fire-transition",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-cartoon-fire-transition/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-cartoon-fire-transition"
+    },
+    {
+      "name": "ae-cartoon-rope-text",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-cartoon-rope-text/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-cartoon-rope-text"
+    },
+    {
+      "name": "ae-cartoon-transition",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-cartoon-transition/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-cartoon-transition"
+    },
+    {
+      "name": "ae-film-strip-orbit",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-film-strip-orbit/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-film-strip-orbit"
+    },
+    {
+      "name": "ae-flip-title-v3",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-flip-title-v3/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-flip-title-v3"
+    },
+    {
+      "name": "ae-flying-page-type",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-flying-page-type/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-flying-page-type"
+    },
+    {
+      "name": "ae-glass-slice-effect",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-glass-slice-effect/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-glass-slice-effect"
+    },
+    {
+      "name": "ae-helix-type-orbit",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-helix-type-orbit/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-helix-type-orbit"
+    },
+    {
+      "name": "ae-ink-displace-type",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-ink-displace-type/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-ink-displace-type"
+    },
+    {
+      "name": "ae-local-type-shatter",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-local-type-shatter/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-local-type-shatter"
+    },
+    {
+      "name": "ae-per-character-drift",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-per-character-drift/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-per-character-drift"
+    },
+    {
+      "name": "ae-portrait-carousel-cut",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-portrait-carousel-cut/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-portrait-carousel-cut"
+    },
+    {
+      "name": "ae-prismatic-rays",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-prismatic-rays/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-prismatic-rays"
+    },
+    {
+      "name": "ae-radio-wave-expand",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-radio-wave-expand/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-radio-wave-expand"
+    },
+    {
+      "name": "ae-random-type-land",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-random-type-land/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-random-type-land"
+    },
+    {
+      "name": "ae-silhouette-type-morph",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-silhouette-type-morph/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-silhouette-type-morph"
+    },
+    {
+      "name": "ae-spectrum-sidewalls",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-spectrum-sidewalls/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-spectrum-sidewalls"
+    },
+    {
+      "name": "ae-spectrum-type-matte",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-spectrum-type-matte/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-spectrum-type-matte"
+    },
+    {
+      "name": "ae-split-glare-title",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-split-glare-title/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-split-glare-title"
+    },
+    {
+      "name": "ae-stylized-audio-spectrum",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-stylized-audio-spectrum/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-stylized-audio-spectrum"
+    },
+    {
+      "name": "ae-text-flip-anim",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-text-flip-anim/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-text-flip-anim"
+    },
+    {
+      "name": "ae-voronoi-split",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-voronoi-split/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-voronoi-split"
+    },
+    {
+      "name": "ae-watercolor-ink-flow",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-watercolor-ink-flow/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-watercolor-ink-flow"
+    },
+    {
+      "name": "ae-watercolor-line-bg",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-watercolor-line-bg/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-watercolor-line-bg"
+    },
+    {
+      "name": "ae-watery-anime-eyes",
+      "source": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "upstream_commit": "82b7a0d0242fb637eedf16dd42bdde3e6a4eb614",
+      "upstream_path": "skills/ae-watery-anime-eyes/SKILL.md",
+      "license": "CC BY-NC-SA 4.0 (non-commercial; share-alike; attribution)",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\ae-watery-anime-eyes"
+    },
+    {
+      "name": "hiapi-hand-painted-animation",
+      "source": "https://github.com/HiAPIAI/hiapi-hand-painted-animation-skill",
+      "upstream_commit": "a1651678446104020ce977c996ea4602a807ea2e",
+      "license": "MIT",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\hiapi-hand-painted-animation"
+    },
+    {
+      "name": "scenario-after-effects-animation",
+      "source": "https://github.com/scenario-labs/skills",
+      "upstream_commit": "bda8dd5fad9e9d3d0f8a3c66a5850444aade3b9c",
+      "upstream_path": "skills/dcc/after-effects/scenario-after-effects-animation",
+      "license": "MIT",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\scenario-after-effects-animation"
+    },
+    {
+      "name": "scenario-after-effects-character-rigging",
+      "source": "https://github.com/scenario-labs/skills",
+      "upstream_commit": "bda8dd5fad9e9d3d0f8a3c66a5850444aade3b9c",
+      "upstream_path": "skills/dcc/after-effects/scenario-after-effects-character-rigging",
+      "license": "MIT",
+      "local_path": "C:\\Users\\36213\\.dsh\\skills\\scenario-after-effects-character-rigging"
+    }
+  ]
+}

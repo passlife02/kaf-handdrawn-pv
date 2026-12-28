@@ -1,0 +1,3327 @@
+[
+  {
+    "name": "ae-2027-import-model-anim",
+    "description": "【纯AE原生/RealFlow · 导入 3D 模型动画完全指南 / AE 2027 导入模型动画 / FBX 动画不播放】 在 Adobe After Effects（AE 25/26/27 高级 3D / Advanced 3D）中导入并激活 3D 模型动画（FBX 烘焙动画 / GLB / glTF）。完整覆盖 3ds Max 导出 FBX 勾选「烘焙动画（Bake Animation）」、解决 AE 导入后默认静止的关键操作——展开图层「动画选项（Animation Options）→ 名称（Name）」手动选择 Take 001，附双案例（墙体破碎动画 + 路径约束动画）像素核验对照、AE 版本差异、排错表与供应商中立自动化边界。触发词：AE 2027 导入模型动画、FBX 动画不播放、GLB 动画导入、Bake Animation、烘焙动画、动画选项、Animation Options、Take 001、Advanced 3D、高级 3D、3ds Max 导出 FBX 到 AE、模型设置、破碎动画导入、路径约束动画导入。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "导入 3D 模型动画完全指南",
+      "ae-native",
+      "realflow",
+      "3d"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "RealFlow"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-2027-import-model-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-abstract-growth-transition",
+    "description": "像素柱阵生长转场｜Trapcode Mir 3 + AE 马赛克。将清晰图叠化为色块，用同一张动态贴图驱动网格颜色和起伏，制作竖向拉伸或黑白纵深浮雕（Pixel Growth Transition）。",
+    "tags": [
+      "after-effects",
+      "trapcode-mir",
+      "mosaic",
+      "amplitude-layer",
+      "pixel-growth",
+      "抽象生长转场",
+      "像素柱阵",
+      "浮雕"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Mir 3",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-abstract-growth-transition\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-anime-color-ribbons",
+    "description": "五色飘带沿弧线收腰翻面｜Trapcode Particular 沿点光轨迹铺静止精灵，关闭 Face Camera，用粒子旋转 Y 控制扭转。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "trapcode-particular",
+      "P粒子",
+      "light-emitter",
+      "sprite",
+      "动漫彩带",
+      "扭转拖尾"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-anime-color-ribbons\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-anime-fire",
+    "description": "AE 赛璐璐动漫火焰（Anime Fire / Cel-Shaded Flame）：用动态贝塞尔叉尾、毛边和定向湍流做翻卷轮廓，以流动置换图、亮度遮罩和错帧叠出青焰、灰影与金边，双层原生 Glow 收尾。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "ae-native",
+      "anime-fire",
+      "cel-shading",
+      "displacement-map",
+      "luma-matte",
+      "动漫火焰"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Deep Glow"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-anime-fire\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-anime-mirror-character",
+    "description": "金色雕花圆镜中的人物随镜头交错掠过（Mirror Portrait Array）。E3D 挤出蒙版、独立贴图并散布；Blender 导出三款静态镜框 GLB，导入 AE 高级 3D，用相机穿行。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "动漫镜中人物制作",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "anime",
+      "动漫",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-anime-mirror-character\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-anime-op-light-rays",
+    "description": "冲屏蓝光、星云球与金红方点光柱 · Trapcode Particular + Form / Anime OP Light Rays。用 Aux 拖尾、分形球壳和原生 Glow 分镜调色。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "trapcode-particular",
+      "P粒子",
+      "trapcode-form",
+      "aux",
+      "glow",
+      "动漫光线",
+      "粒子球"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Starglow",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-anime-op-light-rays\\SKILL.md",
+    "has_jsx": true,
+    "images": 11
+  },
+  {
+    "name": "ae-anime-petal-rain",
+    "description": "翻面仍有柔光的动漫花瓣雨（Petal Rain）。用 E3D 双面单瓣或 Blender 导出的 GLB 在高级 3D 中制作透明循环，Particular 盒子发射、流体漂浮、精灵随机起播，Deep Glow 2 加色差。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "动漫花瓣雨",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "deep-glow",
+      "anime",
+      "动漫"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "BCC",
+      "Deep Glow",
+      "Element 3D",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-anime-petal-rain\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-anime-text-motion",
+    "description": "虚线字阵与水波揭字｜Trapcode Form · Anime Grid Text Motion。用纹理多边形铺 7×6 方格，错帧圆环和双层 Alpha 遮罩揭字，尾段文字随网格甩开。",
+    "tags": [
+      "after-effects",
+      "trapcode-form",
+      "text-motion",
+      "track-matte",
+      "水波",
+      "虚线字阵"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Red Giant",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-anime-text-motion\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-arc-hit-dissolve",
+    "description": "弧形斩从右向左扫过，阵列逐片变红、飘字、消失｜Trapcode Particular 图层发射器 + AE 径向擦除（Arc Hit Dissolve / Layer Emitter）。用窄扇触发一次性贴图，用扩张扇区持续移除原阵列。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Radial Wipe",
+      "Layer Emitter",
+      "弧形斩",
+      "命中反馈",
+      "买量动画"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-arc-hit-dissolve\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-ark-p3-classroom",
+    "description": "方舟 P3 风格逆光教室，花瓣从拱窗斜飘入室（Backlit Classroom）。E3D 投影或高级 3D 导入 Blender 预烘窗影的 GLB，Particular 用窗边发射盒、风力和湍流吹散单瓣，Deep Glow 2 柔化逆光。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作方舟 P3 教室场景与花瓣飘落",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "deep-glow",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Element 3D",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-ark-p3-classroom\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-armor-assemble-anim",
+    "description": "环绕真人的铠甲飞入、穿插与扣合（Armor Assembly）。E3D 读取 OBJ 序列并用 Matte Shadow 遮挡；Blender 导出分件 GLB，在高级 3D 中打键，用人物遮罩恢复前后关系。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作铠甲组合动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-armor-assemble-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-black-sphere-effect",
+    "description": "红白涡流黑球 / Black Hole Accretion Disc｜Trapcode Particular 涡流管驱动条纹，CC Flo Motion 与反转遮罩挖空，叠加正交星盘。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "黑球",
+      "吸积盘",
+      "trapcode-particular",
+      "P粒子",
+      "vortex-tube",
+      "cc-flo-motion",
+      "particles",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-black-sphere-effect\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-blast-vanish-ring",
+    "description": "金环爆开、密集图形局部闪红消失｜Trapcode Particular · Blast Vanish Ring / Layer Emitter。用两张互补 Alpha 分配出生位置，切换中心精灵并短暂停住，外围粒子继续移动。适合范围命中、清怪反馈与图标消散。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Layer Emitter",
+      "Sprite",
+      "Shockwave",
+      "爆炸清怪",
+      "局部消散"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-blast-vanish-ring\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-block-image-transition",
+    "description": "整图裂成厚方块，镜头从十字通道穿出（Block Image Transition）。E3D 分离挤出对象并用图层 UV 贴图；Blender 分区导出 GLB 并保留整图 UV，在高级 3D 中推开四组砖墙。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "方块图像转场",
+      "ae-native",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "transition",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-block-image-transition\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-book-open-effect",
+    "description": "【纯AE原生 · 制作图书打开效果】 在 Adobe After Effects 中使用 3D 图层、书脊锚点定位与错帧翻页关键帧制作立体图书打开动画（Book Open Effect / 3D Book Flip / Page Turn），适用于片头包装、画册展示、故事书开篇与图文翻阅动效。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作图书打开效果",
+      "ae-native",
+      "3d"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-book-open-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-burning-type-embers",
+    "description": "燃烧揭字与飞散余烬（Burning Type / Embers）｜Trapcode Particular 图层发射器、CC Burn Film；原片另用 Real Glow。错开两帧提取新显笔画，以同一条边裁出橙色炭纹并限定粒子出生位置。",
+    "tags": [
+      "After Effects",
+      "MAD",
+      "燃烧文字",
+      "轨道遮罩",
+      "CC Burn Film",
+      "Trapcode Particular",
+      "Layer Emitter",
+      "Real Glow"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-burning-type-embers\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-bw-impact-flash",
+    "description": "在 AE 制作黑白闪冲击帧（Impact Frame）：Tint 与随附 CC Threshold 保留灰阶，普通阈值加提取抠出局部黑块，用横向分形条纹驱动 Displacement Map 拉出细笔触。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "impact-frame",
+      "threshold",
+      "fractal-noise",
+      "displacement-map",
+      "黑白闪",
+      "横向拉丝"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-bw-impact-flash\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-candy-rubik-anim",
+    "description": "糖果色白边魔方分层扭转（Candy Rubik’s Cube）。E3D 用双盒镂空白壳、九宫格 OBJ 和三组空对象；Blender 导出实体白棱 GLB 切片，在 AE 高级 3D 独立转层。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "Candy 风卡通白边魔方动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "卡通",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-candy-rubik-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-card-atlas-flip",
+    "description": "双面卡阵图集翻转｜纯 AE 原生卡片擦除，预排正背大图、按行列切卡、径向灰度控制翻面顺序、随机错时与纵深散开。适合卡牌墙、照片阵列、中心向外翻牌；附原创几何分层 JSX。",
+    "tags": [
+      "After Effects",
+      "卡片擦除",
+      "Card Wipe",
+      "双面图集",
+      "翻牌",
+      "径向渐变",
+      "JSX"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-card-atlas-flip\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-card-dealing-anim",
+    "description": "24 张牌逐张飞入六列四行牌阵（Card Dealing）。E3D 按形状顺序插值两组网格；Blender 导出正背独立的薄牌 GLB，在 AE 高级 3D 错帧落位。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "3D 逐张发牌动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-card-dealing-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-cartoon-bouncy-bg",
+    "description": "卡通贴纸逐格弹出、铺满停稳｜Trapcode Particular。Box 网格控制出场顺序，精灵从出生起播放一次回弹动画，按格数停发（Bouncy Sprite Grid）。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "sprite",
+      "grid",
+      "bounce",
+      "卡通背景"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-bouncy-bg\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-card-character",
+    "description": "用 AE 原生效果给透明立绘或图形做抽帧跳动的剪纸白边。Simple Choker 负向扩张，Extract 去黑，再用 Roughen Edges 剪切和 Random Seed 让白卡折角逐拍换形。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "cartoon",
+      "simple-choker",
+      "roughen-edges",
+      "random-seed",
+      "剪纸白边",
+      "抽帧"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-card-character\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-film-strip",
+    "description": "【Stardust/BAO Boa · 制作卡通 3D 流动胶卷效果 / AE卡通胶卷 / 3D胶卷流动】 在 Adobe After Effects 中使用 BAO Boa（非 Stardust）将 5000×500 超长条四色渐变卡通胶卷预合成沿开放 S 形 Mask 弯曲成 3D 流动胶卷，并叠加纯白硬边投影。适用于「AE卡通胶卷」「3D胶卷流动」「BAO Boa 路径扭曲」「Cartoon Film Strip」「Film Ribbon Path Bend」等需求。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作卡通 3D 流动胶卷效果",
+      "stardust",
+      "bao-boa",
+      "cartoon",
+      "卡通",
+      "film-strip"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "BAO Boa",
+      "Element 3D",
+      "Particular",
+      "Stardust",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-film-strip\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-fire-transition",
+    "description": "AE 卡通燃烧转场（Cartoon Fire Transition / Ember Ring Reveal）：扩张毛边圆揭开下个镜头，同源错帧与反转 Alpha 做金色细环、橙红宽环，分形杂色生火星，原生发光叠加并压暗洞口。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "ae-native",
+      "cartoon-fire",
+      "burn-transition",
+      "alpha-matte",
+      "ember-ring",
+      "燃烧转场"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Deep Glow"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-fire-transition\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-glass-shatter",
+    "description": "卡通玻璃从中心爆裂，紫白碎片翻飞露出下一镜（Radial Glass Shatter）。E3D 用 Glass 三槽贴图与双组径向过渡；Blender 导出 GLB，在 AE 高级 3D 分片驱动，真实折射另合成。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作卡通玻璃破碎",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "glass",
+      "玻璃",
+      "cartoon",
+      "shatter"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-glass-shatter\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-cartoon-letter-drop",
+    "description": "【纯AE原生/PhysicDesk · 制作卡通字母掉落 / AE卡通字母掉落 / 问号掉落背景】 在 After Effects 中用 PhysicDesk（v2.4.440）2D 物理引擎将卡通问号/字母从顶部线形发射并真实碰撞堆叠，烘焙为可编辑 Text 图层后预合成填充纯白并垫天蓝背景。适用于「AE卡通字母掉落」「问号掉落背景」「物理掉落文字」「PhysicDesk 文字发射」「cartoon letter drop」「falling question marks physics」。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作卡通字母掉落",
+      "ae-native",
+      "physicdesk",
+      "newton-4",
+      "text-motion",
+      "cartoon"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Newton",
+      "Particular",
+      "Physic3D",
+      "PhysicDesk"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-letter-drop\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-lines",
+    "description": "双眼圆环隧道 / Cartoon Tunnel Lines｜Trapcode EchoSpace 控制 3D 环阵的纵深、递减缩放与偏心运动，24 mm 广角配水平镜像。可脚本建层。",
+    "tags": [
+      "after-effects",
+      "trapcode-echospace",
+      "3d-camera",
+      "ring-tunnel",
+      "卡通线条",
+      "镜像"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "EchoSpace",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-lines\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-pendulum-balls",
+    "description": "四颗星空玻璃球交替碰撞（Newton’s Cradle）。E3D 用挤压、Glass 和双辅助通道；Blender 将固定架与端摆分别导出 GLB，用 AE 高级 3D 挂点驱动，透射另合成。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "卡通玻璃星空钟摆球",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "玻璃",
+      "cartoon",
+      "卡通"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Newton",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-pendulum-balls\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-cartoon-rope-text",
+    "description": "【纯AE原生/PhysicDesk · 制作卡通绳索文字 / 绳子吊字 / 2D物理文字弹跳】 在 Adobe After Effects 中使用第三方 2D 物理模拟扩展 PhysicDesk（窗口 → 扩展 → PhysicDesk 中文版，实测 v2.4.440）制作卡通绳索悬挂文字弹跳动画（Cartoon Rope Text / Hanging Bouncy Text），涵盖逐字导入、Huge Brick 1 静态锚条固定、Rope 绳索绑定与可拉伸弹性参数（刚度 0.3 / 恢复速度 0.2）、129 帧物理录制与导出回 AE 标准形状层/文字层，并提供原生表达式与 Newton 等替代方案。适用于「卡通绳索文字」「绳子吊字」「2D物理文字弹跳」「PhysicDesk教程」「AE绳索悬挂动画」。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作卡通绳索文字",
+      "ae-native",
+      "physicdesk",
+      "text-motion",
+      "文字",
+      "cartoon"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Newton",
+      "PhysicDesk"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-rope-text\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-cartoon-star-transition",
+    "description": "手绘白边星星斜向扫过剪点｜Trapcode Particular。双星分帧随机定形，点发射配合斜视相机与空气湍流，先做笔触再包白边（Cartoon Star Transition）。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "sprite",
+      "transition",
+      "brush-strokes",
+      "星星转场"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-star-transition\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-cartoon-tears",
+    "description": "卡通像素眼泪 · Trapcode Form / Pixel Tear。CC Threshold、提取与填充制作分层水滴，方形粒子通过 XY 图层贴图实时读取颜色和高光。",
+    "tags": [
+      "after-effects",
+      "trapcode-form",
+      "layer-maps",
+      "pixel-art",
+      "水滴",
+      "卡通眼泪"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Red Giant",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-tears\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-transition",
+    "description": "在 After Effects 用原生 Card Wipe 制作卡通多条开合转场（Cartoon Multi-Bar Wipe）。羽化圆控制双列翻牌时序，Fill 去掉明暗，再用白、珊瑚粉、柔蓝三层错帧遮住切点。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "ae-native",
+      "transition",
+      "card-wipe",
+      "cartoon",
+      "卡通转场"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-transition\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-cartoon-water-petals",
+    "description": "粉色花瓣贴水摇曳，倒影随涟漪破碎（Cartoon Water Petals）。E3D 修 UV 并翻转模型；Blender 导出双面花瓣 GLB，在 AE 高级 3D 渲染，再按触水点镜像画面，两路共用焦散水波。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作卡通水面花瓣",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "water-fluid",
+      "cartoon",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-water-petals\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-cartoon-windmill-spin",
+    "description": "蓝边折纸风车旋转与翻飞彩叶（Cartoon Windmill Spin）。E3D 弯曲单瓣后环形复制，或在 Blender 预弯叶片，导出 GLB 分开驱动转子与握柄；Particular 用盒子发射白叶精灵，关表面相机，沿 Z 吹动并翻面。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作卡通风车转动",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "cartoon",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cartoon-windmill-spin\\SKILL.md",
+    "has_jsx": false,
+    "images": 10
+  },
+  {
+    "name": "ae-character-space",
+    "description": "头亮尾暗的上升代码雨、双层字符空间｜Trapcode Particular。26 帧字库随机起播，负重力带动字头，Aux 留字或透明合成错帧拖尾（Rising Glyphs / Code Rain）。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "字符空间",
+      "代码雨",
+      "trapcode-particular",
+      "P粒子",
+      "sprite",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-character-space\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-chromatic-heart-effect",
+    "description": "切面玻璃心脏、虹彩心跳与放射金属细线（Chromatic Heart）。E3D 用 Glass、锥化和 Holographic Foil；Blender 导出 GLB 分件配高光通道近似，真实折射需另渲。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作崩坏炫彩心脏",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "holographic-foil",
+      "玻璃",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-chromatic-heart-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-coiled-text-flow",
+    "description": "【E3D/Mir 3 · 真 3D 盘绕文字流动 / 3D 文字丝带 / 交错圆环文字】 在 Adobe After Effects 中用 Superluminal Stardust（Model 基本体平面 + 双面材质 + Deform 灯光路径与变换级联）制作真 3D 盘绕文字流动与双环交错丝带动画（Coiled 3D Text Ribbon Flow / Kinetic Typography Ring）。适用于「盘绕文字流动」「3D 文字丝带」「交错圆环文字」「Stardust 路径变形文字」等动效需求。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "真 3D 盘绕文字流动",
+      "element-3d",
+      "trapcode-mir",
+      "stardust",
+      "text-motion",
+      "文字"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Mir 3",
+      "Red Giant",
+      "Stardust",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-coiled-text-flow\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-coin-drop-op",
+    "description": "双面硬币翻落、碰撞与堆砌（Rigid Body Coin Drop）。E3D 制币后交 Physic3D 解算；Blender 导出 GLB 后可手排少量硬币，密集碰撞用外部刚体预烘焙。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "酒鬼女神OP 双面硬币掉落与刚体堆砌",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "physic3d",
+      "粒子",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Physic3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-coin-drop-op\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-compass-underwater-bubbles",
+    "description": "罗盘缓沉，冷色表镜前后升起气泡（Underwater Compass）。E3D 或 Blender GLB 负责表体。Trapcode Particular 从模型边缘或透明轮廓发泡，按距离分前后。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "崩坏罗盘水下气泡效果",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "水下气泡"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-compass-underwater-bubbles\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-concentric-ring-type",
+    "description": "PV 文字圆环、同轴字筒与俯视漏斗（3D Ring Type / Concentric Text Tunnel）｜原片用 Trapcode EchoSpace，附纯 AE 分层 JSX。沿圆形蒙版排字，逐字与整层反向转 X，沿 Y 复制收口。",
+    "tags": [
+      "After Effects",
+      "PV",
+      "文字路径",
+      "逐字3D",
+      "环形阵列",
+      "Trapcode EchoSpace",
+      "Ring Type",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "EchoSpace",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-concentric-ring-type\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-concept-line-motion",
+    "description": "双层扭转白色线环雕塑（Concept Line Motion）。E3D 用形状顺序和双组插值铺开 50 环；Blender 预建内外两束并导出 GLB，在 AE 独立旋转。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作概念线条运动",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-concept-line-motion\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-creative-text-anim",
+    "description": "【纯AE原生/Newton 4 · 创意文字动画】 在 Adobe After Effects 中制作「累」字拧发条生长弯曲并物理坍塌的创意文字动画（AE创意文字动画 / 弹簧折笔文字 / 拧发条文字 / Newton 4 文字掉落坍塌 / CC Bend It 弯曲生长 / Creative Text Animation / Spring Text Collapse）。先拆解底部「小」、顶部「田」、中部折笔「主体」与「底部」四层蒙版并做 3D 轴心旋转，再通过轨道遮罩逐节推出与 CC Bend It 弯曲颤动，最后冻结帧切片并用 Newton 4 解算多刚体碎块坍塌（含纯原生零插件替代方案）。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "创意文字动画",
+      "ae-native",
+      "newton-4",
+      "text-motion",
+      "文字",
+      "生长"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Newton"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-creative-text-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-creative-transition-99",
+    "description": "【纯AE原生/Transformer · 9块9创意转场 / 折纸鸽子转场 / 画面折叠飞走】 在 Adobe After Effects 中使用 CEP 扩展 Transformer（Extended 分类下的 Real 3D Transform 折纸鸽子预设）将画面一键拆解为可全 3D 环绕观看的折纸飞鸟转场，并附纯 AE 原生经典 3D 折叠替代方案。适用于「9块9创意转场」「折纸鸽子转场」「画面折叠飞走」「Transformer 转场」「AE 3D origami bird transition」「paper fold transition」等任务。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "9块9创意转场",
+      "ae-native",
+      "transformer-cep",
+      "transition",
+      "转场",
+      "3d"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-creative-transition-99\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-crystal-apple-effect",
+    "description": "紫晶苹果、内裂纹与贯穿光丝（Crystal Apple / Refraction）。E3D 用双苹果材质和圆柱环阵；Blender 导出 GLB 分件做反光与遮挡，真实折射另合成同机位通道。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作崩坏水晶苹果",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "玻璃",
+      "3d"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-crystal-apple-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-cursor-card-magnify",
+    "description": "卡阵悬停放大、光标扫牌与点击回弹：[纯 AE 原生] 路径关键帧和距离表达式；[需插件: Trapcode Form] 原片用动态草图、写入、反向 Alpha 和灰度贴图驱动粒子尺寸。适用于预录鼠标交互动效。",
+    "tags": [
+      "After Effects",
+      "Trapcode Form",
+      "卡牌",
+      "动态草图",
+      "尺寸映射",
+      "光标",
+      "悬停",
+      "点击反馈"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-cursor-card-magnify\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-desk-xmas-tree-converge",
+    "description": "实拍桌面上的挂饰旋聚成树（Desk Christmas Tree / Particle Convergence）。E3D 导出 OBJ 给 Form 采样并挤出顶星；Blender 导出 GLB 分束错时归位，无需粒子插件。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作桌面圣诞树汇聚",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-form",
+      "trapcode-starglow",
+      "粒子",
+      "christmas"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Red Giant",
+      "Starglow",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-desk-xmas-tree-converge\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-desktop-pc-perspective",
+    "description": "让笔记本屏幕变成随实拍镜头产生视差的房间（Screen Portal / Parallax）。E3D 翻转盒法线；Blender 导出开口房间和道具 GLB，两路都用解算相机与屏幕遮罩。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作桌面电脑透视效果",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-desktop-pc-perspective\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-domain-suction",
+    "description": "领域黑洞、厚盘流星与穿心白弧（Domain Suction / Vortex Gate）｜Trapcode Particular 涡流管配 CC Flo Motion、反转 Alpha 和正交白盘；附可编辑的碎片螺旋吸入练习。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Vortex Tube",
+      "CC Flo Motion",
+      "领域黑洞",
+      "吸入转场"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-domain-suction\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-e3d-particle-interaction",
+    "description": "让彩色丝带绕人物前后穿插（Particular / Z-Buffer）。用 E3D 反相深度，或从 Blender 导出的 GLB 在高级 3D 预合成中提取深度，两路都用 Particular 做逐像素遮挡，Alpha 仅能裁轮廓。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "particles",
+      "粒子",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-e3d-particle-interaction\\SKILL.md",
+    "has_jsx": false,
+    "images": 10
+  },
+  {
+    "name": "ae-energy-flow",
+    "description": "【Stardust/Deep Glow · 能量流动特效 / 丝状流光 / 角色气场】 在 Adobe After Effects 中用 Stardust（Model 平面 + Material 自发光贴图 + Deform 灯光路径与 Twist 扭曲）结合 AE 自带「烟雾升腾 (Rising Smoke)」长条流动贴图与顶层 Deep Glow 2/3 单双色指数辉光，制作环绕角色、带 3D 空间透视与独立多路径的丝状能量流动特效。适用于「能量流动」「丝状流光」「角色气场」「Stardust 路径丝带」「红橙色魔气/灵气」等场景。含 A/B 双支线完整节点拓扑、全参数实测值、原生/第三方替代路线与供应商中立 AE MCP 自动化三级执行链。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "能量流动特效",
+      "stardust",
+      "deep-glow"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "3D Stroke",
+      "BAO Boa",
+      "Deep Glow",
+      "Stardust",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-energy-flow\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-face-morph-effect",
+    "description": "让人像面具逐层掀开，露出白色内页（Mask Peel / Face Morph）。E3D 双组弯曲插值；Blender 导出 GLB 分片绕边错时翻转，连续卷曲可另烘透明序列。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "火影变脸特效",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-face-morph-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-fan-card-spiral",
+    "description": "卡牌顺时针开扇、螺旋追叠（Card Fan Spiral / Staggered Rotation）｜原片用 Trapcode EchoSpace；附纯 AE 原生 JSX。外置锚点配合逐层旋转延迟，11 张卡绕同一圆心展开、换图、再合拢。",
+    "tags": [
+      "After Effects",
+      "Trapcode EchoSpace",
+      "Card Fan",
+      "卡牌",
+      "螺旋",
+      "买量动效",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "EchoSpace",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-fan-card-spiral\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-film-negative-motion",
+    "description": "【Stardust · 制作崩坏底片运动】 在 Adobe After Effects 中使用 Superluminal Stardust 节点式三维粒子插件与点光路径变形制作「崩坏底片运动」效果（Film Negative Motion / Disrupted Film Strip / Stardust Path Deform Film）。支持中英文触发：崩坏底片、胶卷运动、胶片路径变形、底片显影、Stardust 路径变形、film negative motion、film strip deform、light path film animation。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作崩坏底片运动",
+      "stardust",
+      "粒子",
+      "film-strip"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "Red Giant",
+      "Rowbyte",
+      "Stardust"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-film-negative-motion\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-film-strip-orbit",
+    "description": "用 AE 随附的 CC Cylinder 制作胶卷环绕、照片绕物与前后遮挡（Film Strip Orbit）。在透明长条排片，拆成 Outside 和 Inside 夹住主体，同步转角，调亮背光面。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "cc-cylinder",
+      "film-strip",
+      "photo-wrap",
+      "胶卷环绕",
+      "前后遮挡"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-film-strip-orbit\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-fingerprint-transition",
+    "description": "暗红指纹推进，纹路变成档案箱群，地面渐显红印（Fingerprint Transition）。E3D 导出双材质箱堆供 Stardust 沿路径排布；Blender 导出的 GLB 静态箱堆在高级 3D 中沿参考线摆放。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "stardust",
+      "transition",
+      "转场",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Stardust",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-fingerprint-transition\\SKILL.md",
+    "has_jsx": false,
+    "images": 11
+  },
+  {
+    "name": "ae-fish-school",
+    "description": "PV 鱼群绕主体环游、转弯收窄、同色细丝拖尾（Fish School / Vortex Tube）｜Trapcode Particular 用扁盒布鱼、流体推行、精灵随运动转向，Aux 描出游迹；附原创摆尾小鱼 JSX。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Fish School",
+      "Vortex Tube",
+      "Sprite",
+      "Aux",
+      "鱼群",
+      "环游",
+      "拖尾"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-fish-school\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-flip-title-v3",
+    "description": "双面分块翻转标题｜AE 原生 · 3D tile flip。用 7×4 网格切片、背面局部预翻和父子级错帧旋转制作海报翻牌；原片用 Cut By Mask 辅助切分。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "ae-native",
+      "cut-by-mask",
+      "tile-flip",
+      "3d",
+      "翻转标题"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-flip-title-v3\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-flower-sea-anim",
+    "description": "风吹花海｜Trapcode Form。以根部为轴摆动，纹理多边形随机循环，单层网格与点光塑造纵深（Swaying Flower Field）。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "花海动画",
+      "trapcode-form",
+      "textured-polygon",
+      "shading",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-flower-sea-anim\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-flying-film-strip",
+    "description": "【E3D/Stardust · 3D 空间胶卷飞舞】 在 Adobe After Effects 中使用 Superluminal Stardust 制作 3D 空间胶卷飞舞与多条阵列相册效果（双侧透空胶卷长条合成 → 灯光穿镜 3D 曲线路径 → Stardust Model 平面高分段+双面材质+HDR 环境球与发光补亮 → Deform 路径变形与扭曲/偏移生长 → Emitter+Particle+Replica 快速复制 6 条空间花束 → AE 原生摄像机景深虚化）。适用于空间回忆墙、二次元/摄影相册转场、音乐 PV 胶片蔓延镜头。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "3D 空间胶卷飞舞",
+      "element-3d",
+      "stardust",
+      "film-strip",
+      "胶卷",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "BAO Boa",
+      "Deep Glow",
+      "Element 3D",
+      "Stardust"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-flying-film-strip\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-flying-page-type",
+    "description": "纸上标题离页翻飞，字影留在细网格上｜纯 AE 原生 · Flying Page Type。用逐字 3D、下斜坡范围选择器、随机排序与平行光投影，让两行字从斜视书页或网页上错落升空。",
+    "tags": "",
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-flying-page-type\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-flying-tickets-anim",
+    "description": "票券沿曲线汇聚、折返飞散｜Trapcode Particular。用点光引导运动路径或驱动 Box 沿途出生，双层精灵随速度转向（Flying Tickets / Sprite Trail）。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "飞舞门票",
+      "trapcode-particular",
+      "P粒子",
+      "sprite",
+      "motion-path"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-flying-tickets-anim\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-form-card-turn",
+    "description": "青光追着卡阵从中心逐圈翻面｜Trapcode Form + Deep Glow · Radial Card Flip / Layer Maps。用羽化圆盘驱动纹理多边形绕 Y 轴翻转，透明圆环筛出发光副层。附 Form + AE 原生发光 JSX。",
+    "tags": "",
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-form-card-turn\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-form-energy-surge",
+    "description": "金色光柱周围的竖直细丝向外鼓成球，三角碎光迸开（PV Energy Surge / Spherical Field）。Trapcode Form 字符串配球形场与局部 X 分形，第二个 Form 展开碎片；原片用 Deep Glow，示例用 AE 原生发光。",
+    "tags": [
+      "After Effects",
+      "Trapcode Form",
+      "Deep Glow",
+      "Box Strings",
+      "Spherical Field",
+      "能量空间波动",
+      "PV"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-form-energy-surge\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-form-logo-shear",
+    "description": "PV 标志背后的金色粒子竖列，上下错位、流动后碎散（Logo Particle Shear / Vertical Light Columns）。用 Trapcode Form 单面网格、尺寸贴图与 Y 分形置换，AE 分形杂色控制消散；Deep Glow 可选。",
+    "tags": [
+      "After Effects",
+      "Trapcode Form",
+      "Layer Maps",
+      "Fractal Field",
+      "标志动效",
+      "粒子流动",
+      "亮度遮罩"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-form-logo-shear\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-form-orbit-gallery",
+    "description": "卡牌环绕缩放展示｜Trapcode Form · Orbit Gallery / Card Carousel。纹理多边形绕成单圈，横移的灰白贴图同时控制尺寸和翻面，公转配合贴图让近处的牌依次放大、转正。",
+    "tags": [
+      "After Effects",
+      "Trapcode Form",
+      "Textured Polygon",
+      "Layer Maps",
+      "卡牌环绕",
+      "翻面",
+      "轮播"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-form-orbit-gallery\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-gift-box-fold",
+    "description": "十字纸面折成立方体，疾转中切成丝带礼盒（Gift Box Fold / Spin Reveal）。E3D 用群组代理对齐 OBJ；Blender 导出的 GLB 用高级 3D 独立渲染，按同一旋转轴叠化。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "礼盒折叠转真实 3D 礼盒动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-gift-box-fold\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-glass-crack-glow",
+    "description": "镜面碎片张开，紫粉光只从裂隙射出（Glass Crack Glow）。E3D 双层用 Matte Shadow 挡住背板；Blender 分片导出 GLB，在高级 3D 渲染后用反向 Alpha 提取裂缝。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "玻璃破碎 · 裂缝光效",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-shine",
+      "deep-glow",
+      "glass",
+      "玻璃"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Element 3D",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-glass-crack-glow\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-glass-slice-effect",
+    "description": "用 AE 原生梯度渐变、CC RepeTile 和 CC Blobbylize 制作长虹玻璃折射（Fluted Glass），用 Card Wipe 让竖条横向错位、不翻面。含可替换图像的动态 JSX 示例。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "玻璃切片",
+      "长虹玻璃",
+      "fluted-glass",
+      "cc-blobbylize",
+      "card-wipe"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-glass-slice-effect\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-glowing-light-lines",
+    "description": "八股金线沿 S 弯穿行，带起星点和翻飞书页（Glowing Light Lines / Flying Pages）。Particular 用点光源铺线撒星、路径灯引导纸页；单页可用 E3D 弯曲，或在 Blender 制成 GLB 后用高级 3D 自转，也可分层跟随。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "金色流光线条与翻飞书页",
+      "ae-native",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "deep-glow",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Element 3D",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-glowing-light-lines\\SKILL.md",
+    "has_jsx": false,
+    "images": 12
+  },
+  {
+    "name": "ae-glowing-speed-lines",
+    "description": "流光速度线与冲击波隧道 | Trapcode Particular · Speed Lines & Shockwave Tunnel。白环 Alpha 发射主粒子，Aux 沿途留金线，另用点发射让羽化环等距穿镜，Deep Glow 2 可选。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "layer-emitter",
+      "aux",
+      "shockwave",
+      "流光速度线",
+      "冲击波隧道"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "BCC",
+      "Deep Glow",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-glowing-speed-lines\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-glowing-xmas-tree-particles",
+    "description": "螺旋金丝圣诞树｜Trapcode Particular 跟随偏轴点光绕锥上升，零速金丝留轨，金斑与雪花向外飘，顶星可用 Optical Flares。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "streaklet",
+      "sprite",
+      "light-emitter",
+      "金丝圣诞树",
+      "雪花"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Optical Flares",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-glowing-xmas-tree-particles\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-gold-burst-effect",
+    "description": "黄铜硬币翻落，在暗红地面与环形币堆前弹起（Gold Coin Burst / Stack Drop）。E3D 造币、Physic3D 解算；Blender 将币堆与单币分别导出 GLB，在高级 3D 手调接触和回弹。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "炸金硬币掉落特效",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "physic3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Physic3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-gold-burst-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-graphic-op-strokes",
+    "description": "折线阵列逐排下压、回弹，单侧亮带向上扫过（Graphic Opener / Stroke Wave）。教程用 Trapcode EchoSpace，附纯 AE 原生 JSX；适合图形片头、错帧线阵、台阶光带背景。",
+    "tags": [
+      "After Effects",
+      "Trapcode EchoSpace",
+      "Stroke Wave",
+      "定向模糊",
+      "Alpha 轨道遮罩",
+      "时间重映射",
+      "错帧"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "EchoSpace",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-graphic-op-strokes\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-ground-growth-anim",
+    "description": "蓝光沿方格地面推进，地砖起伏后落成暗金属（Grid Tile Growth）。E3D 用双群组定向插值；Blender 导出 GLB 分件，AE 错帧升起，另做蓝光边。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作地面生长动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "deep-glow",
+      "growth",
+      "生长",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-ground-growth-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-ground-illusion-spiral",
+    "description": "实景路面沿纵深拧成螺旋（Ground Illusion Spiral）。BR Projection + E3D 可调 Twist；Blender 将静态投射与定型曲面烘焙为 GLB，连续扭转另出透明序列。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作地面幻术螺旋",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "br-projection",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-ground-illusion-spiral\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-growing-path-chain",
+    "description": "沿可编辑贝塞尔路径转弯、尾端加节、整串变粗的珠链（Growing Path Chain / Snake Trail）。原片用 Trapcode EchoSpace；附纯 AE 原生 JSX，直接生成跟随层，按帧延迟采样头珠位置。",
+    "tags": [
+      "After Effects",
+      "Trapcode EchoSpace",
+      "路径跟随",
+      "贪吃蛇增长",
+      "位置关键帧",
+      "valueAtTime",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "EchoSpace",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-growing-path-chain\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-hanging-film-effect",
+    "description": "紫夜横杆上的镂孔胶片成排轻摆（Hanging Film）。E3D 挤出框体、网格复制；Blender 将挂杆与夹片分别导出为 GLB，绕各自夹点错时摆动。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作崩坏悬挂胶片效果",
+      "ae-native",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "粒子",
+      "film-strip",
+      "胶片"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-hanging-film-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-heart-particle-burst",
+    "description": "粉紫爱心爆环 / Heart Particle Burst｜Trapcode Particular + Deep Glow 2。用圆盘方向、空气阻力和渐入湍流做一次爆开、减速悬停与翻转飘散。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "爱心爆发",
+      "trapcode-particular",
+      "P粒子",
+      "deep-glow-2",
+      "disc-burst",
+      "turbulence-field",
+      "sprite"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-heart-particle-burst\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-helix-type-orbit",
+    "description": "纯 AE 原生经典 3D｜螺旋上升文字环绕人物（Helix Type Orbit / Per-character 3D）。圆形蒙版排字，双动画器把字立起并逐字抬高，让前排字穿过人物身前、后排字被轮廓遮住。",
+    "tags": [
+      "After Effects",
+      "螺旋文字",
+      "人物环绕",
+      "逐字3D",
+      "Text on Path",
+      "Ramp Up"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-helix-type-orbit\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-infinite-fireworks",
+    "description": "升空、爆开和同色星轨（Fireworks / Emit from Parent），用 Trapcode Particular 的四套系统做烟花；也可按事件拆成多层，按拍控制每次爆开。",
+    "tags": [
+      "after-effects",
+      "烟花",
+      "trapcode-particular",
+      "P粒子",
+      "emit-from-parent",
+      "粒子级联",
+      "拖尾"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-infinite-fireworks\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-ink-displace-type",
+    "description": "斜纹置换显字、笔刷扫字、红蓝错色碎边｜原片用 Trapcode 3D Stroke 和 Deep Glow，附纯 AE 原生蒙版切片 JSX。让笔锋前方闪白、经过处留下清晰实字。",
+    "tags": [
+      "After Effects",
+      "文字动画",
+      "Alpha 遮罩",
+      "分形杂色",
+      "置换图",
+      "色散",
+      "3D Stroke",
+      "Deep Glow",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "3D Stroke",
+      "Deep Glow",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-ink-displace-type\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-light-streak-wind",
+    "description": "五线霓虹流光、彩色符号沿弧线追逐（Light Streak / Sprite Trail / Motion Path）｜Trapcode Particular 用点光沿途铺五点精灵，另一层用 Air 运动路径送出图形。原片用 Deep Glow，静音 JSX 用原生发光。",
+    "tags": "",
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-light-streak-wind\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-line-maze",
+    "description": "【BAO Boa · 等距箭头线条迷宫 / 箭头解谜 / 买量游戏迷宫】 在 Adobe After Effects 中制作买量游戏风「等距箭头线条迷宫」解谜动画：先用 1000×1000 参考网格合成（Grid 宽度滑块锁定正方形）建立统一格子基准，绘制并按目标区域裁剪出标准透明箭头图块（`7`、`9`），再在 1920×1080 主合成复用同一网格以 Shift 绘制正交折线开放蒙版，通过 BAO Boa（或纯原生 Trim Paths + Auto-Orient / createPath 表达式）驱动箭头沿迷宫路径恒定长度滑行出局。适用于「线条迷宫」「箭头解谜」「买量游戏迷宫」「等距拐角动画」「BAO Boa 路径弯曲」。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "等距箭头线条迷宫",
+      "bao-boa"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "BAO Boa"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-line-maze\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-liquid-orbit-effect",
+    "description": "透明水膜和飞滴螺旋环绕道具（Liquid Orbit）。E3D 播放 RealFlow 变拓扑 OBJ 序列；Blender 导出中心物 GLB，水体按同机位分层渲染合成。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作方舟液体环绕特效",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "realflow",
+      "water-fluid",
+      "流体"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "RealFlow",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-liquid-orbit-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-local-type-shatter",
+    "description": "局部文字破碎、笔画缺角向右上飞散｜AE 原生碎片（Shatter / Local Type Shatter）。用互补蒙版分开静止字身和透明碎源，叠两档三角碎片，让其余文字保持可读。附可编辑 JSX。",
+    "tags": [
+      "After Effects",
+      "Shatter",
+      "局部文字破碎",
+      "蒙版",
+      "笔画飞散",
+      "JSX"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-local-type-shatter\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-lyric-morph-motion",
+    "description": "【TextExploder/Super Morphings · 文字歌词动效变形】 在 Adobe After Effects 中制作英文/中文歌词文字的错落排版变形与曲线拖尾动效（TextExploder 拆单字 → 复制竖版变体文字 → Super_Morphings 1.0.2 Shift 交替配对变形 → Trails Count=1 单条拖尾连线及左上角偏移 Bug 修复），并提供零脚本纯原生 ExtendScript/形状路径替代方案与 AE MCP 三级自动化边界。适用于歌词 PV、MV 动态排版、字效转场。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "文字歌词动效变形",
+      "textexploder",
+      "super-morphings",
+      "text-motion",
+      "文字"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Super Morphings",
+      "TextExploder"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-lyric-morph-motion\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-magic-card-effect",
+    "description": "暖金流光绕立体卡框，多卡独立换图与翻面（Magic Card Flip）。E3D 挤框并分配纹理槽；Blender 将正背与金属侧壁导出为 GLB，AE 分卡旋转。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作魔法卡牌",
+      "ae-native",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-3d-stroke",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "3D Stroke",
+      "Element 3D",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-magic-card-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-magic-sword-circle",
+    "description": "让金属飞剑绕人旋转、前遮后藏（Magic Sword Circle / Camera Clipping）。E3D 用环形复制和距离裁切，Blender 导出单剑 GLB，在 AE 绕轴复制并在两侧换层。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作 3D 剑阵环绕",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "粒子",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-magic-sword-circle\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-maze-growth-anim",
+    "description": "【纯AE原生/AutoFill · 迷宫生长动画】 在 Adobe After Effects 中制作双层水波电路感迷宫生长动画（mazeFX 脚本生成圆滑迷宫 → AutoFill v1.1.5 突破 5 点限制改用图层 Alpha 多起点生长 → 外层毛边 Roughen Edges 柔光轮廓 → 简单阻塞 Simple Choker 内缩遮罩 + 分形杂色 Fractal Noise 湍流平滑 + 色调 Tint #7BF7F3 泛青流光）。含完整像素核验参数表、8 张高清标注图、纯原生零插件替代思路（JSX 随机迷宫形状路径 + Trim Paths 生长）及供应商中立 AE MCP 自动化边界。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "迷宫生长动画",
+      "ae-native",
+      "autofill",
+      "mazefx",
+      "水流",
+      "growth"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "AutoFill",
+      "mazeFX"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-maze-growth-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-mc-cartoon-map",
+    "description": "方块风卡通立体地图｜Trapcode Mir 3 + AE 马赛克、色调分离、色调。用独立颜色图和高度图做 MC 风阶梯海岸、山地与俯视运镜（Voxel Terrain Map）。",
+    "tags": [
+      "after-effects",
+      "trapcode-mir",
+      "height-map",
+      "voxel-terrain",
+      "mosaic",
+      "posterize",
+      "MC风格",
+      "立体地图"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Mir 3",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-mc-cartoon-map\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-mc-castle-growth",
+    "description": "让方块城堡从一个起点向四周逐圈长出（MC Castle Growth / Radial）。E3D 用双群组径向插值，Blender 分件导出 GLB，按距离错帧。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作 MC 城堡生长动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "growth",
+      "生长",
+      "minecraft",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-mc-castle-growth\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-mc-igloo-growth",
+    "description": "冰蓝方块从门基向塔尖错落生长（MC Igloo Growth / Cartoon Outline）。E3D 用定向扫描和法线描边，Blender 分层导出 GLB，在 AE 错帧并从渲染画面提边。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作 MC 冰屋生长方块动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "卡通",
+      "growth",
+      "生长",
+      "minecraft"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-mc-igloo-growth\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-mc-shatter-effect",
+    "description": "【纯AE原生/Physic3D · MC 风格三维破碎效果 / MC风格破碎 / 我的世界破碎】 在 After Effects 中制作 Minecraft（MC）方块角色石材质化与三维物理破碎效果。涵盖方块人偶搭建、Granite 花岗岩材质预设、Even Pieces 均匀破碎参数、GLB 碎片序列导出、PD3D Orbit 轨道摄像机与聚光灯/周围光布光，以及无插件纯 AE 原生 Shatter（碎片）替代方案。触发关键词：MC风格破碎、我的世界破碎、史蒂夫变石头碎掉、方块破碎、均匀破碎、三维物理破碎、Physic3D、Minecraft shatter effect、block fracture、even pieces、GLB debris、Shatter fallback。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "MC 风格三维破碎效果",
+      "ae-native",
+      "physic3d",
+      "shatter",
+      "破碎",
+      "minecraft"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Physic3D"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-mc-shatter-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-mc-text-converge",
+    "description": "像素文字斜向汇聚｜Trapcode Form + Deep Glow 2 · Pixel Text Convergence。白字控制方块大小，羽化擦除控制局部分散，制作 MC 风格发光字入场与消散。",
+    "tags": [
+      "after-effects",
+      "trapcode-form",
+      "deep-glow-2",
+      "layer-maps",
+      "pixel-text",
+      "像素文字汇聚"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-mc-text-converge\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-mechanical-type-wipe",
+    "description": "机械文字翻转转场（Mechanical Type Wipe）｜AE 原生 Card Wipe 把两句字幕切成横向翻板，错时翻面、三轴错位再归齐。可选 Video Copilot Saber 沿手绘遮罩加粉色电弧，附纯原生 JSX。",
+    "tags": [
+      "After Effects",
+      "Card Wipe",
+      "机械翻牌",
+      "文字转场",
+      "位置抖动",
+      "Saber",
+      "Layer Masks"
+    ],
+    "kind": "check_document",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-mechanical-type-wipe\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-oneclick-film-space",
+    "description": "让两圈镂空胶卷在黑场里弯折穿插、画格流动（3D Film Strip / Film Space）。E3D 实时读取平铺预合成，Blender 导出静态曲面 GLB，按预烘焙的贴图相位逐帧换层。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "一键胶卷空间制作",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "film-strip",
+      "胶卷"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-oneclick-film-space\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-orbit-contact-sparks",
+    "description": "Trapcode Particular｜点光绕行，在纹理上扫出两道相交的圆头透明弧线。用静止粒子和反转 Alpha 做割草、擦除、轨迹揭底（Orbit Trail / Particle Cutout / Alpha Inverted Matte），附双轨几何 JSX。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "点光源",
+      "轨迹擦除",
+      "反转Alpha",
+      "Orbit Trail"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-orbit-contact-sparks\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-palm-city-effect",
+    "description": "把微缩街区稳稳贴在手持平面上，让手指挡住楼角（Palm City / Camera Tracking）。E3D 用 Group Null 对位，Blender 导出城市 GLB，由跟踪空对象带动。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作炫酷掌中城市特效",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-palm-city-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-particle-beam-contact",
+    "description": "红蓝双束在接触面截断，金色冲击环逐次亮起（Beam Contact / Bounce Event）。需 Trapcode Particular：定向点发射、独立 3D 碰撞面、Aux 单次精灵。适合光束触发、能量传输与多目标反馈。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Bounce",
+      "Aux System",
+      "Sprite",
+      "光束",
+      "碰撞反馈"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-particle-beam-contact\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-particle-bounce-splash",
+    "description": "球体触地、青蓝碎片反弹溅射｜Trapcode Particular + Deep Glow（Particle Bounce Splash）。用移动点光源、两段短发射和三维地板做落点反馈；附 Particular 点发射与原生辉光的几何练习。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Bounce",
+      "Sprite",
+      "Deep Glow",
+      "游戏买量",
+      "粒子碰撞",
+      "溅射"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-particle-bounce-splash\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-particle-driven-audio",
+    "description": "音频响应粒子波浪｜Trapcode Form · Audio Reactive Particles。三路 Audio React 分别驱动分形、分散和粒径，从圆心向外传波，错开双层形成回声。",
+    "tags": [
+      "after-effects",
+      "trapcode-form",
+      "audio-reactive",
+      "fractal-field",
+      "粒子波浪",
+      "音频可视化"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-particle-driven-audio\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-particle-flow",
+    "description": "【Particular/Deep Glow · 遮罩驱动粒子流动】 在 Adobe After Effects 中使用 GPU 加速第三方粒子插件 **Fluxion**（开发者 grape_design，经 aescripts / Plugin Play 发布，AE 菜单 `Simulation / 模拟 → Fluxion`，**强烈推荐 v1.1 防崩溃**）通过多条开放 Mask 路径生成矢量场（Vector Field），驱动全屏流场或贴轨粒子流动，并将粒子形状设为「曲线」或「弯曲箭头」实现顺滑弯折贴合。含原帧逐像素核验的插件真名纠偏（非 Flow / Flowing）、全部可见默认值与终值、三色渐变 Hex 采样、直线 vs 曲线 200% 特写对比、Mask 发射压平 Z 轴厚度的两步法、GPU 帧耗时警示、无插件替代思路（Trapcode Particular Motion Path / BAO Boa / AE 原生 Trim Paths + 表达式）与供应商中立 AE MCP 自动化边界。适用于梵高星空流场、路径粒子流、遮罩驱动矢量场、logo 轮廓粒子流、Mask-Driven Flow、Fluxion particle flow VFX。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "遮罩驱动粒子流动",
+      "trapcode-particular",
+      "deep-glow",
+      "bao-boa",
+      "fluxion",
+      "particles"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "BAO Boa",
+      "Deep Glow",
+      "Fluxion",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-particle-flow\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-particle-waterfall",
+    "description": "盘面水流抵边后垂成环形丝瀑｜Trapcode Particular 定向点射铺盘，图层发射器沿透明圆环接力，重力下拉、Aux 留丝。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "layer-emitter",
+      "track-matte",
+      "particle-waterfall",
+      "粒子瀑布"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-particle-waterfall\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-particle-xmas-tree",
+    "description": "分枝粒子圣诞树与蓝色点阵涟漪｜Trapcode Form 用灰度环起伏地面，示例用 Particular 点发射器逐枝往返，暖金树冠收尖后亮星。",
+    "tags": [
+      "after-effects",
+      "trapcode-form",
+      "trapcode-particular",
+      "P粒子",
+      "layer-maps",
+      "displacement",
+      "粒子圣诞树",
+      "涟漪"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-particle-xmas-tree\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-per-character-drift",
+    "description": "逐字 3D 飘动、竖排双列从镜前飞回落版｜纯 AE 原生；用文字动画器、上斜坡范围选择器、随机排序与斜视相机制作错落翻转入场，附逐字分层 JSX。",
+    "tags": [
+      "After Effects",
+      "逐字3D",
+      "文字动画",
+      "上斜坡",
+      "随机排序",
+      "摄像机",
+      "ExtendScript"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-per-character-drift\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-pingpong-effect",
+    "description": "乒乓球反弹时的火焰拖尾与跟球光晕｜按源时间戳写球心轨迹，Trapcode Particular 与 Optical Flares 共用点光或直连坐标，出画停发留余火。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "optical-flares",
+      "ball-tracking",
+      "乒乓球",
+      "火焰拖尾"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Optical Flares",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-pingpong-effect\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-portrait-carousel-cut",
+    "description": "人物环绕转场、立绘轮换到前景（Portrait Carousel / Camera-facing Billboards）｜纯 AE 原生经典 3D。四张透明立绘沿 XZ 十字排开，空对象旋转 Y 轴，自动定向保持正脸，俯视镜头拉开前后排。",
+    "tags": [
+      "After Effects",
+      "经典3D",
+      "人物环绕转场",
+      "空对象",
+      "自动定向",
+      "Portrait Carousel",
+      "Auto-Orient"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-portrait-carousel-cut\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-prismatic-rays",
+    "description": "七彩背光、剪影放射光、游戏买量炫光：AE 梯度渐变与色光 Colorama 映色，Trapcode Shine 拉出光丝，双层还原主体；附纯原生动态几何射线 JSX。",
+    "tags": [
+      "After Effects",
+      "七彩背光",
+      "梯度渐变",
+      "Colorama",
+      "Trapcode Shine",
+      "放射光",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-prismatic-rays\\SKILL.md",
+    "has_jsx": true,
+    "images": 10
+  },
+  {
+    "name": "ae-pv-tech-transition",
+    "description": "赛博像素消散转场｜扫描带咬出冰蓝方块，Form 映射跳动数字，Trapcode Particular 从透明底方块发射碎粒随风飘散，Deep Glow 提亮边缘。",
+    "tags": [
+      "after-effects",
+      "trapcode-form",
+      "trapcode-particular",
+      "P粒子",
+      "deep-glow",
+      "layer-emitter",
+      "digital-dissolve",
+      "科技转场"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode",
+      "Trapcode Form"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-pv-tech-transition\\SKILL.md",
+    "has_jsx": true,
+    "images": 11
+  },
+  {
+    "name": "ae-radio-wave-expand",
+    "description": "用 AE 原生无线电波与水平置换制作同心冲击环（Radio Waves / shockwave rings）。按波龄着色，分形杂色亮度遮罩切碎副波，保留连续主环与两侧电流锯齿；附无插件 JSX。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "ae-native",
+      "radio-waves",
+      "shockwave",
+      "luma-matte",
+      "电波扩散"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Deep Glow"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-radio-wave-expand\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-random-type-land",
+    "description": "随机文字掉落组合、乱码归位、字内流动灰纹（Random Type Landing / Character Scramble）｜纯 AE 原生。用文字动画器的上斜坡和随机排序让字母从不同高度换形落定，以文字 Alpha 裁出分形杂色。",
+    "tags": [
+      "After Effects",
+      "文字动画器",
+      "随机排序",
+      "字符位移",
+      "Ramp Up",
+      "Fractal Noise",
+      "Alpha Matte"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-random-type-land\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-rhythm-cube-spiral",
+    "description": "黑白方块螺旋通道（Rhythm Cube Tunnel）：E3D 环形复制与多物体分散，或用 Blender 导出 GLB 分环错拍推进。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作音游方块螺旋空间",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-rhythm-cube-spiral\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-rhythm-cube-wave",
+    "description": "音游金属柱阵起伏（Rhythm Cube Wave）：E3D 用 Chrome 与低频位置噪波，或用 Blender 导出 GLB 倒角柱按行列错相传波。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "音游金属方块起伏",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-rhythm-cube-wave\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-rope-coil-particles",
+    "description": "PV 粒子绳索盘绕、多股彩绳与绞线拖尾（Particle Rope / Twisted Cord）｜Trapcode Particular 灯光发射双色或三色圆片精灵，侧风拉长，Z 自转绞股，湍流带动整绳起伏。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Sprite",
+      "粒子绳索",
+      "PV",
+      "绞线",
+      "Turbulence"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-rope-coil-particles\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-sand-type-dissolve",
+    "description": "文字沙化飘散、标志崩解成右上方细沙｜Trapcode Particular · Sand Type Dissolve / Layer Emitter。分形杂色擦字，错帧反向 Alpha 提取断口，让新粒子只从刚消失的笔画出生。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Layer Emitter",
+      "Sand Dissolve",
+      "文字沙化",
+      "亮度反转",
+      "粒子飘散"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-sand-type-dissolve\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-silhouette-type-morph",
+    "description": "剪影变文字、轮廓变字、笔画分裂与字腔打开：纯 AE 原生蒙版路径插值，拆部件预合成，配对首顶点与方向，用相减蒙版保留有孔字形。",
+    "tags": [
+      "After Effects",
+      "剪影变字",
+      "蒙版路径",
+      "自动追踪",
+      "预合成",
+      "字腔"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-silhouette-type-morph\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-silky-light-ribbon",
+    "description": "冰蓝光丝上下交错｜Trapcode Particular 用静止盒子分布精灵，逐粒从出生起播放 3D Stroke 窄条动画，粒子旋转 Z 反向，Starglow 与 Deep Glow 2 收光。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "trapcode-3d-stroke",
+      "trapcode-particular",
+      "P粒子",
+      "trapcode-starglow",
+      "deep-glow-2",
+      "sprite",
+      "丝光穿梭"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "3D Stroke",
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Starglow",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-silky-light-ribbon\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-snow-type-field",
+    "description": "落雪在地上堆出竖排文字｜Trapcode Particular · Snow Typography / Layer Emitter。用水平字面发射、重力和地板粘附保留笔画，再叠一层细小的盒子雪。适合冬日问候、积雪字和标志显形。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Snow Typography",
+      "Layer Emitter",
+      "Bounce",
+      "粒子下雪文字",
+      "碰撞粘附"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-snow-type-field\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-soul-gem-effect",
+    "description": "红玻璃宝石与金饰扫光（Soul Gem）：E3D 逐槽换材质、转环境，或用 Blender 导出 GLB 金托配同机位玻璃折射通道。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "魔法少女灵魂宝石 3D 渲染与辉光",
+      "element-3d",
+      "deep-glow",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-soul-gem-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-spectrum-sidewalls",
+    "description": "音频频谱双侧白墙、透视跑道、游戏剪辑：纯 AE 原生，用 CC RepeTile 延伸三维地面，单侧模拟谱线配油漆桶封底，复制预合成形成同步起伏的两侧山峰。附可选音频输入与静音关键帧 JSX。",
+    "tags": [
+      "After Effects",
+      "音频频谱",
+      "三维摄影机",
+      "CC RepeTile",
+      "油漆桶",
+      "游戏剪辑"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-spectrum-sidewalls\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-spectrum-type-matte",
+    "description": "音频频谱 + 百叶窗 + Alpha 轨道遮罩，纯 AE 原生制作 PV 音频文字、横条断字、随声音起伏的像素柱标题；支持项目音频驱动或静音关键帧示意。",
+    "tags": [
+      "After Effects",
+      "音频频谱",
+      "百叶窗",
+      "轨道遮罩",
+      "PV文字"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-spectrum-type-matte\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-spiral-film-shatter",
+    "description": "在 After Effects 中用中继器和反转 Alpha 制作双排齿孔，斜放胶卷后用 CC Cylinder 卷成楼梯式螺旋，再以互补蒙版和高粘度 Shatter 撕开一端。Spiral Film Strip / Local Shatter，原生效果与随附 CC。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "cc-cylinder",
+      "apc-shatter",
+      "film-strip",
+      "螺旋胶卷",
+      "局部破碎",
+      "互补蒙版"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-spiral-film-shatter\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-spiral-water-flow",
+    "description": "透明水流螺旋绕剑（Spiral Water Flow）：E3D 读取 RealFlow 的 OBJ 序列，或用 Blender 导出 GLB 剑身配外渲水体、遮挡和折射通道。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "螺旋水流环绕效果",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "realflow",
+      "water-fluid",
+      "水流",
+      "3d"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "RealFlow",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-spiral-water-flow\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-split-animation",
+    "description": "【Particular/Stardust · 分裂动画】 在 Adobe After Effects 中用 Superluminal Stardust 节点粒子系统制作「翅膀飞行 → 拖尾 → 途中分裂成多股带尾迹继续飞行」动画（13 节点拓扑：Emitter + 主粒子 + 主拖尾 A 分支 + 30%~31% 极短窗口产卵分裂 B 分支 + Ctrl+D 复制子拖尾 C 分支）。含逐帧像素核验参数终值、Over Life 曲线、Texture 只读 Alpha 开关、Color 02 色板、Trapcode Particular 替代思路，以及针对 Stardust 私有画布 UI 的供应商中立 AE MCP 自动化边界与三级退化链。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "分裂动画",
+      "trapcode-particular",
+      "stardust",
+      "粒子"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Stardust",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-split-animation\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-split-glare-title",
+    "description": "半截字填充与发光描边｜Saber 读取文字、色相贴图与双重羽化蒙版制作左白右黑的蓝紫炫光片头；附纯 AE 原生动态分色脚本。",
+    "tags": [
+      "After Effects",
+      "Saber",
+      "半截字",
+      "炫光文字",
+      "色相",
+      "蒙版",
+      "片头"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-split-glare-title\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-stagger-card-axis",
+    "description": "卡牌落下、偏心绕圈、逐张归堆（Offset Pivot / Staggered Card Spin）。原片用 Trapcode EchoSpace 的 Transform Delay，附纯 AE 原生 JSX 直接建层打键。",
+    "tags": [
+      "After Effects",
+      "Trapcode EchoSpace",
+      "卡牌翻转",
+      "偏心旋转",
+      "变换延迟",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "EchoSpace",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-stagger-card-axis\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-staircase-growth-anim",
+    "description": "碎片阶梯逐级生长（Staircase Growth）：E3D 用透明面片与双群组定向插值，或用 Blender 导出 GLB 踏面与立面分件错帧展开。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作王者荣耀阶梯生长动画",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "growth",
+      "生长",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-staircase-growth-anim\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-stylized-audio-spectrum",
+    "description": "在 After Effects 制作黑白放射环形频谱（Radial Audio Spectrum）：原生数字单侧竖条经极坐标和反转光学补偿成环，叠加半圈羽化网格与锥度描边。支持项目音频驱动和无素材静音演示。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "audio-spectrum",
+      "polar-coordinates",
+      "audio-reactive",
+      "环形频谱",
+      "锥度描边"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "3D Stroke",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-stylized-audio-spectrum\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-stylized-cup-op",
+    "description": "三只酒杯环转，玻璃高光与红酒切成红白黑硬边（Stylized Cup / CC Threshold RGB）。E3D 用管、圆柱与 Glass；Blender 导出 GLB 酒液和高光分件近似玻璃，两路都在渲染后分色。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "酒鬼女神 OP 风格化杯子",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "glass",
+      "玻璃",
+      "cc-threshold-rgb"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-stylized-cup-op\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-stylized-scene-v1",
+    "description": "黑白书群在暗红底上聚成人物再翻滚炸开（Book Scatter / Silhouette）。E3D 挤压书壳并按图层复制；用 Blender 导出的静态开本 GLB 沿剪影布点，分层驱动穿镜。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "风格化黑白 3D 书本按人物轮廓炸开",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-3d-stroke",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "3D Stroke",
+      "Element 3D",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-stylized-scene-v1\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-stylized-scene-v2",
+    "description": "翻滚升空的黑心、硬白高光与毛边轮廓（Glossy Hearts / Threshold）。E3D 用 3D 网格随机散布，用 Blender 导出的心形 GLB 分层错动，渲染后按 Alpha 描边。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "风格化场景制作",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "卡通",
+      "3d",
+      "threshold"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-stylized-scene-v2\\SKILL.md",
+    "has_jsx": false,
+    "images": 7
+  },
+  {
+    "name": "ae-stylized-text-collision",
+    "description": "【Physic3D/Video Gogh · 风格化 3D 文字碰撞效果】 在 Adobe After Effects（2026.3+ 高级 3D）中配合 Physic3D 扩展与 RE:Vision Video Gogh 制作风格化 3D 文字碰撞与方块堆积动效（AE stylized 3D text collision / rigid body physics typography）：形状图层绘制跷跷板横梁与三角支撑 → Physic3D 导入并设置静态/Sleeping/动态三态 → 内置文字生成器拆字母 AELAOHU + 阵列生成器散布 44 个随机小方块 → 烘焙 Rec 1 导出为 53 个单体 3D 模型层 → 「合成 2」隐藏天蓝纯色批量赋色 → 图层样式黑描边 + 浅蓝底 + Video Gogh Oily 油画风。适用于“文字碰撞”“3D 物理文字掉落”“Physic3D”“方块堆积”“油画卡通文字”。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "风格化 3D 文字碰撞效果",
+      "physic3d",
+      "video-gogh",
+      "text-motion",
+      "文字",
+      "3d"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Physic3D",
+      "PhysicDesk",
+      "Stardust",
+      "Video Gogh"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-stylized-text-collision\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-sword-stream-converge",
+    "description": "【E3D/Stardust · 剑流汇聚制作】 在 Adobe After Effects 中使用 Superluminal Stardust（Emitter + Particle + Motion 灯光路径 + Model OBJ + Material UV/HDR 反射 + Replica 复制）制作多重 3D 青铜剑流螺旋汇聚阵列。含完整 6 节点拓扑图、路径灯必须在环境灯上方的层序铁律、定向到路径「双开」（Motion + AE 图层自动定向）、仅 Z 轴随机旋转、双面材质防破面、E3D/免费 HDRI 金属反射与 Replica 复制 6 道 Y=108° 螺旋汇聚实测参数。适用于剑阵汇聚、万剑归宗、玄幻飞剑、3D 模型沿路径阵列、Stardust Replica sword stream VFX。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "剑流汇聚制作",
+      "element-3d",
+      "stardust",
+      "particles"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Particular",
+      "Stardust",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-sword-stream-converge\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-text-flip-anim",
+    "description": "在 After Effects 制作文字碎块翻牌与 RGB 描边拖尾（Text Card Flip / RGB Outline Trail）。用原生 Card Wipe 绑定背面文字与分形杂色，三轴抖动后归位，错开描边文字副本形成彩色残影。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "ae-native",
+      "text-motion",
+      "card-wipe",
+      "rgb-trail",
+      "文字翻转"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-text-flip-anim\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-text-space",
+    "description": "正面一张完整海报，侧转露出阶梯与拉丝（Anamorphic Projection）。E3D 用 Planar XY 读取可替换预合成，Blender 将全场投影 UV 固定在 GLB 上，AE 只移动观察相机。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "视觉错觉文字/图片空间投射",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "text-motion",
+      "文字",
+      "3d",
+      "uv-projection"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-text-space\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-text-string-connect",
+    "description": "【Plexus · 文字牵线制作指南】 在 After Effects 中用 Rowbyte Plexus 的 Beams Renderer 制作「木偶吊线 / 文字牵线」3D 动画：为文字关键锚点建立两组前缀分别为 a/b 的 3D 空对象，a 组绑定文字随动，b 组解绑充当上方固定悬点，分别归入 Group 1/Group 2 并按群组连线。适用于文字悬吊、笔画提拉、节点牵引与弹性落字动效。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "文字牵线制作指南",
+      "plexus",
+      "text-motion",
+      "文字",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Plexus",
+      "Rowbyte",
+      "TextExploder",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-text-string-connect\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  },
+  {
+    "name": "ae-text-trail",
+    "description": "用 AE 原生 24 mm 摄像机、3D 字层 Z 轴推进和预合成 Echo 制作透视文字拖尾（3D Perspective Text Trail）。按负时间间隔取历史帧，让白字蓝边从灭点向两侧展开，近字挡住远字。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "echo",
+      "3d-text",
+      "perspective",
+      "文字拖尾",
+      "残影"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-text-trail\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-time-freeze-trail",
+    "description": "飞行纸鹤沿途留下不同翅姿的定格残影（Time Freeze Trail / Current Time - Freeze）。E3D 读 OBJ 序列，用 Blender 导出的 GLB 分件驱动双翼；两路都用 Particular 冻结出生帧，另附手工定格法。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "时间静止/定格残影拖尾",
+      "element-3d",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "trapcode-particular",
+      "P粒子",
+      "3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-time-freeze-trail\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-time-tunnel-effect",
+    "description": "崩坏风时间隧道（Spiral Time Tunnel）：金属方框、格栅和罗马数字逐节扭转。E3D 挤出路径并按序复制；Blender 导出整段或单节 GLB，在 AE 高级 3D 推镜。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作崩坏时间隧道",
+      "element-3d",
+      "3d",
+      "blender",
+      "glb",
+      "advanced-3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-time-tunnel-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 9
+  },
+  {
+    "name": "ae-tracked-armor-comp",
+    "description": "环绕镜头中让铠甲贴合人物、正确遮住远侧甲片（Tracked Armor Compositing）。E3D 用人体代理和 Matte Shadow；Blender 导出 GLB，在高级 3D 中匹配解算相机，加局部实拍遮挡。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "镜头运动中铠甲合成",
+      "element-3d",
+      "3d",
+      "blender",
+      "glb",
+      "advanced-3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-tracked-armor-comp\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-umbrella-page-flip",
+    "description": "半透明书页展开成伞，J 形伞柄随页漂浮，星点闪落（Umbrella Page Flip）。E3D 反向弯曲或 Blender 预弯书页导出 GLB 分轴翻开，Particular 用盒子发射三种剪影，生命期不透明度控制闪烁。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "意境雨伞翻书",
+      "element-3d",
+      "trapcode-particular",
+      "P粒子",
+      "3d",
+      "blender",
+      "glb",
+      "advanced-3d"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-umbrella-page-flip\\SKILL.md",
+    "has_jsx": false,
+    "images": 11
+  },
+  {
+    "name": "ae-vfx-glass-spray",
+    "description": "玻璃碎片沿轮廓向左上喷散、翻面闪光（Glass Shard Spray / VFX Glass Shatter）｜Trapcode Particular 图层发射，三组动态精灵随机循环，AE 色调统一银灰。附自制几何碎片 JSX。",
+    "tags": [
+      "After Effects",
+      "Trapcode Particular",
+      "Layer Emitter",
+      "Sprite",
+      "玻璃破碎",
+      "碎片飞散"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-vfx-glass-spray\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-voronoi-split",
+    "description": "Voronoi 泰森分裂破碎转场｜原片用 Voronoi Shatter，附纯 AE 原生 JSX。将完整画面切成不规则多边形，白缝软投影、独立三维翻片、错帧散开露出下一镜。",
+    "tags": [
+      "After Effects",
+      "Voronoi",
+      "泰森分裂",
+      "破碎转场",
+      "Alpha遮罩",
+      "投影",
+      "JSX"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-voronoi-split\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-wallpaper-petal-light",
+    "description": "粉色尖尾光带与斜飞的成串花瓣（Petal Light Trails / Live Wallpaper）｜Trapcode 3D Stroke、Particular、Deep Glow。双弧共用湍流置换，单瓣纹理沿主粒子连续留下短尾；附原创几何 JSX。",
+    "tags": [
+      "After Effects",
+      "动态壁纸",
+      "花瓣流光",
+      "3D Stroke",
+      "Particular",
+      "Aux System",
+      "Deep Glow"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "3D Stroke",
+      "Deep Glow",
+      "Particular",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-wallpaper-petal-light\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-watercolor-ink-flow",
+    "description": "放射生长的彩墨与飞白拖尾｜Trapcode Particular 沿父粒子轨迹或位置关键帧铺静止精灵，让白墨竖切片从各自出生时刻播放一次。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "animated-sprite",
+      "alpha-matte",
+      "ink-trails",
+      "水彩墨条"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-watercolor-ink-flow\\SKILL.md",
+    "has_jsx": true,
+    "images": 9
+  },
+  {
+    "name": "ae-watercolor-line-bg",
+    "description": "在 After Effects 原生制作流动水彩竖条背景（Watercolor Lines / Flowing Stripes）。拉长分形杂色、提取暗部，用色光调出粉彩，再以毛边、散布和画笔描边做干刷边缘，分层错速下流。",
+    "tags": [
+      "after-effects",
+      "ae-native",
+      "watercolor",
+      "flowing-stripes",
+      "fractal-noise",
+      "roughen-edges",
+      "水彩线条",
+      "卡通背景"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-watercolor-line-bg\\SKILL.md",
+    "has_jsx": true,
+    "images": 7
+  },
+  {
+    "name": "ae-watery-anime-eyes",
+    "description": "【E3D/Stardust · 卡通眼泪汪汪效果】 在 Adobe After Effects 中用 Superluminal Stardust 的 3D Volume（Emitter→Particle[Model]→Force/Turbulence/Volume→Model→Material）生成实时液态双泪柱，再用 AE 原生「模拟→焦散 (Caustics)」「曝光度」「曲线」完成脸部折射扭曲与亮晶晶高光合成。含全部逐帧像素核验终值、清晰 Stardust 节点连线图、IOR 1.333 与 13.33 口误勘误、原生焦散层序、无插件替代方案与三级自动化执行链。适用于卡通眼泪汪汪、二次元爆哭瀑布泪、3D 液态水柱、Stardust Volume、AE Caustics 焦散折射、anime crying waterfall tears。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "卡通眼泪汪汪效果",
+      "element-3d",
+      "stardust",
+      "particles",
+      "water-fluid",
+      "anime"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Stardust"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-watery-anime-eyes\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-wave-space-cut",
+    "description": "四面画屏环绕主体，脚下同心光圈向外扩散，镜头推入其中一屏切到下一镜（Wave Space Cut / 3D Screen Carousel）。原片用 Trapcode EchoSpace 和 Deep Glow；原生 JSX 用三维层阵列替代 Repeat，配 Radio Waves 和双节点相机。",
+    "tags": [
+      "After Effects",
+      "空间转场",
+      "环形屏幕",
+      "EchoSpace",
+      "Radio Waves",
+      "Deep Glow",
+      "Camera Push In",
+      "JSX"
+    ],
+    "kind": "native_or_optional_plugin",
+    "plugins": [
+      "Deep Glow",
+      "EchoSpace",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-wave-space-cut\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-weapon-particle-glow",
+    "description": "武器暖金粒子流光 / Weapon Particle Glow｜Trapcode Particular 双层光尘与沿刃拖尾，500×100 透明长条纹理、运动定向和相加合成。",
+    "tags": [
+      "after-effects",
+      "trapcode-particular",
+      "P粒子",
+      "weapon-trail",
+      "textured-polygon",
+      "武器流光",
+      "粒子拖尾"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Deep Glow",
+      "Particular",
+      "Red Giant",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-weapon-particle-glow\\SKILL.md",
+    "has_jsx": true,
+    "images": 8
+  },
+  {
+    "name": "ae-wine-glass-splash",
+    "description": "高脚杯倾斜，红酒沿杯壁翻涌、越沿飞溅（Wine Glass Splash）。E3D 同步载入 RealFlow 双 OBJ 序列；Blender 导出刚性杯体 GLB，液体和玻璃折射用同机位分通道合成。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作酒鬼女神酒杯洒水",
+      "element-3d",
+      "realflow",
+      "blender",
+      "glb",
+      "advanced-3d",
+      "水流",
+      "流体"
+    ],
+    "kind": "plugin",
+    "plugins": [
+      "Element 3D",
+      "RealFlow",
+      "Trapcode"
+    ],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-wine-glass-splash\\SKILL.md",
+    "has_jsx": false,
+    "images": 8
+  },
+  {
+    "name": "ae-wine-pour-effect",
+    "description": "【纯AE原生 · 制作酒鬼女神倒酒效果 / 倒酒动画 / 液体流动】 在 Adobe After Effects 中使用纯原生效果（填充 Fill、毛边 Roughen Edges 等）为静态图片或实拍素材制作自然流畅的酒鬼女神倒酒液体流动效果；触发词：倒酒效果、倒酒动画、液体流动、酒液倾倒、AE倒酒、wine pour effect、pouring liquid animation、AE fluid pour、Roughen Edges liquid。",
+    "tags": [
+      "after-effects",
+      "ae-vfx",
+      "制作酒鬼女神倒酒效果",
+      "ae-native",
+      "流体"
+    ],
+    "kind": "native",
+    "plugins": [],
+    "doc": "C:\\Users\\36213\\.dsh\\skill-libs\\aftereffects-tutorial-skills\\skills\\ae-wine-pour-effect\\SKILL.md",
+    "has_jsx": false,
+    "images": 6
+  }
+]
